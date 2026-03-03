@@ -1,0 +1,4 @@
+export const aboutData = {
+    title: "ABOUT ME",
+    description: "I am a Master of Computer Applications (MCA) graduate, completed in 2025, with a strong interest in full-stack web development. I specialize in Java for backend development and have hands-on experience in frontend technologies including HTML, CSS, JavaScript, and React js.Through the projects I have worked on, I have gained practical experience in building responsive user interfaces, developing dynamic web applications, and integrating frontend components with backend logic. I enjoy writing clean, maintainable code and continuously improving my skills by learning new technologies and best practices.I am particularly passionate about creating efficient backend systems using Java while also designing engaging and user-friendly web interfaces. I am seeking opportunities where I can contribute to real-world projects, grow as a developer, and add value to a collaborative development team."
+};

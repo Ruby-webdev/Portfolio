@@ -1,0 +1,125 @@
+.hero_section {
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(to right, #6a676c, #3d3e41);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    padding: 40px 60px;
+    color: white;
+    background-color: #FFFFFF;
+}
+
+.herodata {
+
+    max-width: 600px;
+    /* border: 2px solid black; */
+    padding: 25px;
+    box-shadow: 0px 2px 10px -1px grey;
+    transition: transform 0.4s ease;
+
+    --b: 2em;
+    --h: 1em;
+    --p: 50%;
+    --r: 1.2em;
+    /* padding: 1em; */
+    border-radius: var(--r)/min(var(--r), var(--p) - var(--b)/2) var(--r) var(--r) min(var(--r), 100% - var(--p) - var(--b)/2);
+    background: 100%/calc(100% + var(--h)) 100% linear-gradient(to right, #5a585c, #3d3e41);
+    ;
+    position: relative;
+    z-index: 0;
+}
+
+.herodata:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 calc(-1*var(--h));
+    background-image: inherit;
+    clip-path: polygon(var(--h) max(0%, var(--p) - var(--b)/2), 0 var(--p), var(--h) min(100%, var(--p) + var(--b)/2), 50% 50%);
+}
+
+.herodata:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.4);
+
+}
+
+.herodata h1 {
+    font-size: 48px;
+    color: rgb(79, 192, 236);
+}
+
+.herodata h2 {
+    font-size: clamp(18px, 3vw, 28px);
+    margin: 10px 0px;
+    color: white;
+}
+
+.herodata p {
+    width: auto;
+    margin-bottom: 20px;
+    /* font-size: clamp(14px, 2vw, 18px); */
+}
+
+.herodata button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(100, 165, 191);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.herodata button:hover {
+    background-color: #8e96d6;
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+.contact-form button:active {
+    transform: scale(0.98);
+}
+
+.herodata a {
+    text-decoration: none;
+    font-weight: 700;
+    color: white;
+}
+
+.profilepic {
+    height: 400px;
+    width: 400px;
+    border: 2px solid skyblue;
+    /* border-radius:55% 45% 55% 45%; */
+    border-radius: 50%;
+    object-fit: cover;
+    /* overflow: hidden; */
+}
+
+.profilepic:hover {
+    box-shadow: 0 0 10px rgba(16, 51, 209, 0.4);
+}
+
+
+@media(max-width: 700px) {
+    .hero_section {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 20px 40px;
+    }
+
+    .profilepic {
+        width: 220px;
+        height: 220px;
+    }
+
+    .herodata:hover {
+        transform: none;
+    }
+
+}

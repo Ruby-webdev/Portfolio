@@ -1,0 +1,35 @@
+.footer {
+    height: 100px;
+    width: 100%;
+    background: linear-gradient(90deg, #514e4e, #333);
+    display: flex;
+    align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+}
+.fdata{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+.fdata ul{
+    width: 100%;
+    padding: 5px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+}
+.fdata li{
+list-style-type: none;
+display: flex;
+justify-content: space-around;
+}
+.footer a{
+    text-decoration: none;
+    color: white;
+}
+.footer a:hover{
+    color:  #00bcd4;
+}

@@ -1,0 +1,77 @@
+.about {
+    min-height: 100vh;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    padding: 80px 20px;
+    color: white;
+    background: linear-gradient(to right, #6a676c, #3d3e41);
+   
+}
+
+.about-section {
+    height: 100%;
+    max-width: 800px;
+    width: 100%;
+    /* border: 2px solid black; */
+    padding: 60px 40px;
+    box-shadow: 0px 2px 10px -1px black;
+    transition: transform 0.4s ease;
+
+  clip-path: shape(from 0 0,curve to 4.17% 15.5px with 2.78% 15px,curve to 6.94% 9px with 5.56% 16px,curve to 9.72% 20px with 8.33% 2px,curve to 12.5% 44px with 11.11% 38px,curve to 15.28% 27.5px with 13.89% 50px,curve to 18.06% 20.5px with 16.67% 5px,curve to 20.83% 23.5px with 19.44% 36px,curve to 23.61% 10.5px with 22.22% 11px,curve to 26.39% 5.5px with 25% 10px,curve to 29.17% 9.5px with 27.78% 1px,curve to 31.94% 11.5px with 30.56% 18px,curve to 34.72% 20px with 33.33% 5px,curve to 37.5% 23px with 36.11% 35px,curve to 40.28% 28px with 38.89% 11px,curve to 43.06% 24.5px with 41.67% 45px,curve to 45.83% 25.5px with 44.44% 4px,curve to 48.61% 44.5px with 47.22% 47px,curve to 51.39% 31px with 50% 42px,curve to 54.17% 26.5px with 52.78% 20px,curve to 56.94% 23.5px with 55.56% 33px,curve to 59.72% 13.5px with 58.33% 14px,curve to 62.5% 26.5px with 61.11% 13px,curve to 65.28% 41px with 63.89% 40px,curve to 68.06% 28.5px with 66.67% 42px,curve to 70.83% 7.5px with 69.44% 15px,curve to 73.61% 12.5px with 72.22% 0px,curve to 76.39% 27.5px with 75% 25px,curve to 79.17% 28px with 77.78% 30px,curve to 81.94% 27px with 80.56% 26px,curve to 84.72% 34px with 83.33% 28px,curve to 87.5% 28px with 86.11% 40px,curve to 90.28% 31px with 88.89% 16px,curve to 93.06% 37px with 91.67% 46px,curve to 95.83% 23.5px with 94.44% 28px,curve to 100% 0 with 97.22% 19px,vline to 100%,curve to 95.83% calc(100% - 11px) with 97.22% calc(100% - 5px),curve to 93.06% calc(100% - 22.5px) with 94.44% calc(100% - 17px),curve to 90.28% calc(100% - 29.5px) with 91.67% calc(100% - 28px),curve to 87.5% calc(100% - 23.5px) with 88.89% calc(100% - 31px),curve to 84.72% calc(100% - 32px) with 86.11% calc(100% - 16px),curve to 81.94% calc(100% - 30px) with 83.33% calc(100% - 48px),curve to 79.17% calc(100% - 27px) with 80.56% calc(100% - 12px),curve to 76.39% calc(100% - 41px) with 77.78% calc(100% - 42px),curve to 73.61% calc(100% - 33px) with 75% calc(100% - 40px),curve to 70.83% calc(100% - 24px) with 72.22% calc(100% - 26px),curve to 68.06% calc(100% - 29px) with 69.44% calc(100% - 22px),curve to 65.28% calc(100% - 34px) with 66.67% calc(100% - 36px),curve to 62.5% calc(100% - 28.5px) with 63.89% calc(100% - 32px),curve to 59.72% calc(100% - 25px) with 61.11% calc(100% - 25px),curve to 56.94% calc(100% - 19px) with 58.33% calc(100% - 25px),curve to 54.17% calc(100% - 14.5px) with 55.56% calc(100% - 13px),curve to 51.39% calc(100% - 13px) with 52.78% calc(100% - 16px),curve to 48.61% calc(100% - 16px) with 50% calc(100% - 10px),curve to 45.83% calc(100% - 18.5px) with 47.22% calc(100% - 22px),curve to 43.06% calc(100% - 8.5px) with 44.44% calc(100% - 15px),curve to 40.28% calc(100% - 24px) with 41.67% calc(100% - 2px),curve to 37.5% calc(100% - 40px) with 38.89% calc(100% - 46px),curve to 34.72% calc(100% - 36.5px) with 36.11% calc(100% - 34px),curve to 31.94% calc(100% - 19.5px) with 33.33% calc(100% - 39px),curve to 29.17% calc(100% - 11px) with 30.56% calc(100% - 0px),curve to 26.39% calc(100% - 20px) with 27.78% calc(100% - 22px),curve to 23.61% calc(100% - 24px) with 25% calc(100% - 18px),curve to 20.83% calc(100% - 28.5px) with 22.22% calc(100% - 30px),curve to 18.06% calc(100% - 23px) with 19.44% calc(100% - 27px),curve to 15.28% calc(100% - 27px) with 16.67% calc(100% - 19px),curve to 12.5% calc(100% - 36px) with 13.89% calc(100% - 35px),curve to 9.72% calc(100% - 35px) with 11.11% calc(100% - 37px),curve to 6.94% calc(100% - 24px) with 8.33% calc(100% - 33px),curve to 4.17% calc(100% - 22.5px) with 5.56% calc(100% - 15px),curve to 0 100% with 2.78% calc(100% - 30px),vline to 0);
+
+ 
+  --b: 3em;   
+  --h: 1.8em; 
+  --t: .6;   
+
+  --p: 50%;  
+  --r: 1.2em; 
+
+ 
+  border-radius: min(var(--r),var(--p) - (1 - var(--t))*var(--b)/2) min(var(--r),100% - var(--p) - (1 - var(--t))*var(--b)/2) var(--r) var(--r)/var(--r);
+  background:  linear-gradient(-30deg, #43c3d9, #78cfec); /* the main color */
+  position: relative;
+}
+
+.about-section:before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: clamp(-1*var(--t)*var(--b),var(--p) - (var(--t) + 1)*var(--b)/2,100% - var(--b));
+  width: var(--b);
+  height: var(--h);
+  background: inherit;
+  border-top-right-radius: 100%;
+  -webkit-mask: radial-gradient(calc(var(--t)*100%) 105% at 0 100%,#0000 99%,#000 101%);
+}
+
+.about-section:hover {
+    transform: scale(1.1);
+}
+
+.about-section h2 {
+    margin-bottom: 20px;
+    font-size: clamp(22px, 4vw, 32px);
+
+}
+.about-section p {
+    text-align: left;
+    line-height: 1.4;
+    /* font-size: clamp(14px, 2vw, 18px); */
+
+}
+    
+
+
+@media(max-width:700px){
+    .about-section{
+        padding: 60px 20px;
+    }
+    .about-section:hover{
+        transform: none;
+    }
+    .about h1{
+        margin-bottom: 25px;
+    }
+}
